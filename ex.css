@@ -1,0 +1,194 @@
+/* style.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+#one {
+  background-color: rgb(15, 15, 136);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 20px;
+  gap: 20px;
+}
+
+/* targets <p> elements inside #one */
+#one p {
+  padding-left: 10px;
+}
+
+/* make the logo/title sit on the right */
+#one h2 {
+  margin-left: auto;
+  padding-left: 10px;
+  font-size: 20px;
+}
+
+/* navigation row */
+.one {
+  display: flex;
+  gap: 12px;
+  margin: 8px 10px;
+  align-items: center;
+}
+
+/* target <p> inside .one */
+.one p {
+  font-weight: 400;
+}
+
+/* hero section */
+.two {
+  background-image: url(./google.webp);
+  color: white;
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* target headings and paragraphs inside .two */
+.two h1,
+.two p {
+  font-size: medium;
+  line-height: 1.4;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.6);
+}
+
+/* section title */
+.three h1 {
+  padding-top: 30px;
+  text-align: center;
+  font-size: 28px;
+}
+
+/* cards area */
+.four {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  text-align: center;
+}
+
+.card {
+  border: 1px solid #000;
+  padding: 10px;
+  border-radius: 8px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.card img {
+  width: 100%;
+  max-width: 140px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.card h1 {
+  font-size: 18px;
+  margin: 10px 0 5px;
+}
+
+.card p {
+  font-size: 14px;
+  color: #333;
+}
+
+/* partners row */
+.five {
+  display: flex;
+  gap: 20px;
+  padding: 10px 20px;
+  align-items: center;
+}
+
+/* underline individual items on hover */
+.five p:hover {
+  text-decoration: underline;
+  cursor: default;
+}
+
+/* small responsive touches
+@media (max-width: 700px) {
+  #one h2 {
+    padding-left: 0;
+    margin-left: 0;
+  }
+  .one {
+    flex-wrap: wrap;
+  }
+  .two {
+    height: 60vh;
+  }
+} */
+
+/* second */
+
+/* gpt css */
+ /* Styling for the Partners/Technologies/Courses Grid Section */
+.partners-grid {
+    /* Use Flexbox to arrange the partner cards */
+    display: flex;
+    /* Allow the items to wrap onto the next line */
+    flex-wrap: wrap; 
+    /* Center the cards in the middle of the container */
+    justify-content: center;
+    /* Add some space around the entire section */
+    padding: 20px;
+    gap: 15px; /* Space between the cards */
+}
+
+/* Styling for a single Partner Card */
+.partner-card {
+    /* Set a fixed size for the cards to keep them uniform */
+    width: 200px;
+    height: 150px;
+    
+    /* Center content (logo and text) inside the card */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    /* Make the card look nice with a white background and subtle shadow */
+    background-color: white;
+    border: 1px solid #ddd; /* Light border */
+    border-radius: 10px; /* Rounded corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+    
+    /* Text style */
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+    
+    /* Simple hover effect to show it's clickable */
+    transition: transform 0.2s;
+}
+
+.partner-card:hover {
+    transform: translateY(-5px); /* Moves the card up slightly on hover */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* IMPORTANT: Styling the images inside the card */
+.partner-card img {
+    /* Ensure images don't stretch the card */
+    max-width: 80px; 
+    max-height: 80px;
+    margin-bottom: 5px;
+
+}
