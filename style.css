@@ -170,3 +170,70 @@
     margin-bottom: 10px;
     text-transform: capitalize;
   }
+
+  /* media query */
+
+  /* MOBILE */
+@media (max-width: 600px) {
+
+  #one {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  #one h2 {
+    padding-left: 0;
+  }
+
+  .one {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .two {
+    height: auto;
+    padding: 40px 10px;
+  }
+
+  .four {
+    grid-template-columns: 1fr;
+  }
+
+  .partner-card {
+    width: 150px;
+    height: 130px;
+  }
+
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-content {
+    width: 100%;
+  }
+}
+
+
+/*TABLET */
+@media (min-width: 601px) and (max-width: 900px) {
+
+  .four {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-content {
+    width: 45%;
+  }
+}
+
+
+/* DESKTOP  */
+@media (min-width: 901px) {
+
+  .four {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
